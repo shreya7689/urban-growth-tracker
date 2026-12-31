@@ -1,0 +1,21 @@
+# Private: never upload
+.streamlit/secrets.toml
+.env
+
+# Large or rebuilt automatically
+.venv/
+venv/
+data/
+demo/
+__pycache__/
+.ipynb_checkpoints/
+land_use_map.png
+change_map.png
+
+# Other tools and downloads
+.agents/
+.claude/
+.DS_Store
+.vscode/
+*.zip
+land-use-app*/
