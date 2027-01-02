@@ -1,4 +1,5 @@
 # Urban Growth and Forest Loss Tracker
+**[Try the live app](https://urban-growth-tracker-xyknbbi7j9y8u5l3y9zqhh.streamlit.app)** (it may take a few minutes to wake up)
 
 Type a place, and this app downloads satellite images from several years, labels the land with a fine-tuned ResNet-18, and shows where and when forest or farmland became built-up.
 
